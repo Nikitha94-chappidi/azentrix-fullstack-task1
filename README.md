@@ -1,5 +1,7 @@
 # Azentrix Personal Budget Tracker 💰📊
 
+**Live Demo Link:** [https://azentrix-fullstack-task1-blush.vercel.app/](https://azentrix-fullstack-task1-blush.vercel.app/)
+
 A high-fidelity, responsive, and intuitive web application designed for small businesses and individuals to track their daily income and expenses in one consolidated dashboard. This replaces clunky spreadsheets and overly complex financial applications with a clean, glassmorphic workspace.
 
 **Github Repository Name:** `azentrix-fullstack-task1`
